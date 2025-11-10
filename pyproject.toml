@@ -24,10 +24,10 @@ dependencies = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-langgraph-cli = { extras = ["inmem"], version = "^0.3.8" }
-pytest = "^8.4.1"
-ruff = "^0.12.10"
-pre-commit = "^4.3.0"
+langgraph-cli = { extras = ["inmem"], version = "^0.4.7" }
+pytest = "^9.0.0"
+ruff = "^0.14.4"
+pre-commit = "^4.4.0"
 
 
 [build-system]
